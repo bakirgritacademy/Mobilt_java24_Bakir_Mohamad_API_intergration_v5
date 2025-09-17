@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/startFragment">
+
+    <!-- StartFragment -->
+    <fragment
+        android:id="@+id/startFragment"
+        android:name="bakir.mohamad.integrationv5.ui.StartFragment"
+        android:label="Start"
+        tools:layout="@layout/fragment_start">
+
+        <!-- Till CitySearch -->
+        <action
+            android:id="@+id/action_startFragment_to_citySearchFragment"
+            app:destination="@id/citySearchFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+    <!-- CitySearchFragment -->
+    <fragment
+        android:id="@+id/citySearchFragment"
+        android:name="bakir.mohamad.integrationv5.ui.CitySearchFragment"
+        android:label="Sök stad"
+        tools:layout="@layout/fragment_city_search">
+
+        <!-- Till Weather -->
+        <action
+            android:id="@+id/action_citySearchFragment_to_weatherFragment"
+            app:destination="@id/weatherFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+    <!-- WeatherFragment -->
+    <fragment
+        android:id="@+id/weatherFragment"
+        android:name="bakir.mohamad.integrationv5.ui.WeatherFragment"
+        android:label="Väder"
+        tools:layout="@layout/fragment_weather">
+
+        <!-- Till WeatherDetail -->
+        <action
+            android:id="@+id/action_weatherFragment_to_weatherDetailFragment"
+            app:destination="@id/weatherDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+    <!-- WeatherDetailFragment -->
+    <fragment
+        android:id="@+id/weatherDetailFragment"
+        android:name="bakir.mohamad.integrationv5.ui.WeatherDetailFragment"
+        android:label="Detaljer"
+        tools:layout="@layout/fragment_weather_detail"/>
+
+    <fragment
+        android:id="@+id/favoriteCitiesFragment"
+        android:name="bakir.mohamad.integrationv5.ui.FavoriteCitiesFragment"
+        android:label="Favoriter"
+        tools:layout="@layout/fragment_favorite_cities" />
+
+</navigation>

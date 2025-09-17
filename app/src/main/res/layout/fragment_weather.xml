@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <!-- Stadens namn -->
+    <TextView
+        android:id="@+id/tvCity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Stad"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Temperatur -->
+    <TextView
+        android:id="@+id/tvTemp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Temperatur"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Beskrivning -->
+    <TextView
+        android:id="@+id/tvDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Beskrivning"
+        android:textSize="16sp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Knapp för detaljer -->
+    <Button
+        android:id="@+id/btnDetails"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Visa detaljer" />
+
+    <!-- Knapp för att lägga till eller ta bort favoritstad -->
+    <Button
+        android:id="@+id/btnToggleFavorite"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lägg till favorit"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Textfält för att skriva stad -->
+    <AutoCompleteTextView
+        android:id="@+id/etCity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ange stad"
+        android:inputType="text"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Knapp för att hämta väder -->
+    <Button
+        android:id="@+id/btnShowWeather"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Visa väder" />
+
+</LinearLayout>
